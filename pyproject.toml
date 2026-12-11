@@ -1,0 +1,40 @@
+[project]
+name = "agentic-course"
+version = "1.0.0"
+description = "Agentic AI with the LangChain ecosystem - course project (Northwind support assistant)"
+requires-python = ">=3.11"
+dependencies = [
+    # --- the core packages used throughout the course ---
+    "langchain>=1.4.0",
+    "langchain-anthropic>=1.7.2",
+    "langchain-core>=1.6.2",
+    "langchain-openai>=1.6.2",
+    "langgraph>=1.2.11",
+    "python-dotenv>=1.2.3",
+    # --- added in Session 2 for chunking and PDF loading ---
+    "langchain-text-splitters>=1.1.0",
+    "pypdf>=5.0.0",
+]
+
+[project.optional-dependencies]
+# Session 4: serving and deployment
+serve = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "sse-starlette>=2.1",
+    "langserve[server]>=0.3.3",
+    "langgraph-cli[inmem]>=0.4",
+]
+# Session 4: tests
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

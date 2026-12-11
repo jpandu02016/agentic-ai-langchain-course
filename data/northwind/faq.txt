@@ -1,0 +1,16 @@
+Northwind Outdoor Gear - Frequently Asked Questions
+
+Q: Where is Northwind based?
+A: Our head office and main warehouse are in Portland, Oregon. We opened in 2011.
+
+Q: Do you have physical stores?
+A: Yes, three: Portland (OR), Seattle (WA) and Boise (ID). Stores are open 9am to 7pm, Monday to Saturday.
+
+Q: Can I change my order after placing it?
+A: You can change or cancel an order within 1 hour of placing it, as long as it has not shipped.
+
+Q: Do you price match?
+A: We match the price of authorised US retailers on identical items in stock, within 14 days of purchase.
+
+Q: How do I contact customer support?
+A: Email support@northwind.example or call 1-800-555-0199, 8am to 6pm Pacific time on weekdays.

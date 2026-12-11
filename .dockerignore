@@ -1,0 +1,6 @@
+.venv
+.env
+.idea
+**/__pycache__
+data/.index
+.langgraph_api
